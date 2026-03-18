@@ -17,6 +17,7 @@ public final class SignGUIPlugin extends JavaPlugin {
     private SignGUIPacketListener packetListener;
 
     @Override
+    @SuppressWarnings("null")
     public void onEnable() {
         ProtocolManager protocolManager = ProtocolLibrary.getProtocolManager();
         packetListener = new SignGUIPacketListener(this, protocolManager);
